@@ -2,7 +2,7 @@
 
 **A deterministic trust score per agent, and a gate that blocks agents that keep being wrong.**
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.**
 TrustLedger is one of the gates. Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
 Correct actions earn trust in proportion to the confidence claimed; wrong ones decay it multiplicatively. A pre-action gate allows an agent only above a threshold. No learned model — a ledger anyone can audit.
